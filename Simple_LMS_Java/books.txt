@@ -1,0 +1,6 @@
+B001	Wings of Fire	A. P. J. Abdul Kalam	true	
+B002	The Guide	R. K. Narayan	true	
+B003	Pride and Prejudice	Jane Austen	true	
+B004	Gitanjli 	Rabindranath Tagore	true	
+B005	The God of Small Things 	Arundhati Roy	true	
+B006	Train to Pakistan 	 Khushwant Singh	true	

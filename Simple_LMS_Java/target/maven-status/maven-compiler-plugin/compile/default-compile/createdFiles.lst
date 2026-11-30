@@ -1,0 +1,8 @@
+lms\Librarian.class
+lms\Library.class
+lms\User.class
+lms\LmsFxApp.class
+lms\Main.class
+lms\Book.class
+lms\Student.class
+lms\StudentRegistry.class
